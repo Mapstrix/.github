@@ -1,7 +1,7 @@
 <p align="center"><a href="https://mapstrix.com"><img src="https://raw.githubusercontent.com/Mapstrix/.github/main/profile/banner.png" alt="Mapstrix: maps and navigation for the UK" width="100%"></a></p>
 
 Mapstrix is a maps, directions, geocoding and turn-by-turn navigation platform for the United Kingdom, with Mapbox-compatible APIs
-and SDKs for iOS, Android and React Native, built on OpenStreetMap.
+and SDKs for iOS, Android and React Native.
 
 **[Website](https://mapstrix.com)** · **[Documentation](https://mapstrix.com/docs)** · **[Get a free token](https://mapstrix.com/portal/login)** · **[Pricing](https://mapstrix.com/pricing)** · **[Status](https://status.mapstrix.com)**
 

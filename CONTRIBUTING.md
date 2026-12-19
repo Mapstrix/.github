@@ -7,8 +7,7 @@ Thank you for helping to improve Mapstrix.
 Open an issue in the repository for the SDK you use. For bugs, a small piece of code or a route (start, end and any points between)
 that shows the problem helps most. Remove your access token first.
 
-Is a road, address or place wrong on the map? The data comes from OpenStreetMap, where
-[anyone can fix it](https://www.openstreetmap.org/fixthemap).
+Is a road, address or place wrong on the map? [Correct the source map](https://www.openstreetmap.org/fixthemap).
 
 ## Send a pull request
 
