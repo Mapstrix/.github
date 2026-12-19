@@ -16,8 +16,8 @@ Is a road, address or place wrong on the map? The data comes from OpenStreetMap,
 2. Keep the change to one subject, and add or update tests.
 3. Run the tests. The commands are at the end of each README.
 
-The SDKs are developed together in one internal repository and copied here. We apply an accepted pull request there, so it appears
-here in a later sync commit and the pull request itself is closed, not merged. We credit you in the commit.
+Accepted changes reach this repository in batches. We apply an accepted pull request to our own copy first, so it appears
+here in a later commit and the pull request itself is closed, not merged. We credit you in the commit.
 
 ## Code rules
 

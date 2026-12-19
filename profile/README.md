@@ -13,7 +13,7 @@ and SDKs for iOS, Android and React Native, built on OpenStreetMap.
 | [mapstrix-ios](https://github.com/Mapstrix/mapstrix-ios) | Swift, iOS 15 and later | [Guide](https://mapstrix.com/docs/ios) |
 | [mapstrix-android](https://github.com/Mapstrix/mapstrix-android) | Kotlin, Android 7.0 and later | [Guide](https://mapstrix.com/docs/android) |
 
-On the web, use [MapLibre GL JS with Mapstrix styles](https://mapstrix.com/docs/web).
+On the web, follow the [web maps guide](https://mapstrix.com/docs/web).
 
 ## Try the API
 
