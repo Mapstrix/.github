@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://mapstrix.com/docs
+    about: Install guides, API reference and migration guides.
+  - name: Account, billing or private question
+    url: https://mapstrix.com
+    about: Email support@mapstrix.com.
+  - name: Something is wrong on the map
+    url: https://www.openstreetmap.org/fixthemap
+    about: The map data comes from OpenStreetMap, where anyone can report or fix it.

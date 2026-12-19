@@ -1,0 +1,16 @@
+name: Feature request
+description: Suggest something the SDK should do
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What are you trying to do?
+      description: Describe the problem, not only the solution.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How should it work?
+      description: If Mapbox has the same feature, name the class or option.
