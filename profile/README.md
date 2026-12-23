@@ -13,6 +13,9 @@ and SDKs for iOS, Android and React Native.
 | [mapstrix-ios](https://github.com/Mapstrix/mapstrix-ios) | Swift, iOS 15 and later | [Guide](https://mapstrix.com/docs/ios) |
 | [mapstrix-android](https://github.com/Mapstrix/mapstrix-android) | Kotlin, Android 7.0 and later | [Guide](https://mapstrix.com/docs/android) |
 
+For AI assistants and the terminal there is the [CLI](https://github.com/Mapstrix/mapstrix-cli), [skills and a plugin](https://github.com/Mapstrix/mapstrix-agent-skills)
+and an [MCP server](https://mapstrix.com/docs/ai/mcp).
+
 On the web, follow the [web maps guide](https://mapstrix.com/docs/web).
 
 ## Try the API
